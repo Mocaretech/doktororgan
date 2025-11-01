@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Jelil Temitope Usman | Social Links</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <style>
+    body {
+      background: linear-gradient(135deg, #1e3c72, #2a5298);
+      font-family: 'Poppins', sans-serif;
+      color: #fff;
+      text-align: center;
+      padding: 60px 20px;
+    }
+    h1 {
+      font-size: 2em;
+      margin-bottom: 10px;
+    }
+    p {
+      margin-bottom: 30px;
+      color: #d1e3ff;
+    }
+    a {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      margin: 10px auto;
+      padding: 12px 20px;
+      width: 260px;
+      background: #ffffff22;
+      border: 1px solid #ffffff55;
+      border-radius: 12px;
+      color: #fff;
+      font-size: 1em;
+      text-decoration: none;
+      transition: all 0.3s ease;
+    }
+    a:hover {
+      background: #ffffff44;
+      transform: scale(1.05);
+    }
+    .icon {
+      font-size: 1.2em;
+    }
+  </style>
+</head>
+<body>
+  <h1>Jelil Temitope Usman</h1>
+  <p>Connect with me 👇🏽</p>
+
+  <a href="https://www.instagram.com/doktororgan/" target="_blank">
+    <i class="fab fa-instagram icon"></i> Instagram
+  </a>
+  <a href="https://x.com/usman_jelil?t=4A2dsLmZB9EOHPqk7VBdfA&s=09" target="_blank">
+    <i class="fab fa-x-twitter icon"></i> Twitter / X
+  </a>
+  <a href="https://wa.me/2347012425262" target="_blank">
+    <i class="fab fa-whatsapp icon"></i> WhatsApp
+  </a>
+  <a href="https://www.linkedin.com/in/jelil-usman-352b3b202" target="_blank">
+    <i class="fab fa-linkedin icon"></i> LinkedIn
+  </a>
+  <a href="https://www.youtube.com/@doktororgan" target="_blank">
+    <i class="fab fa-youtube icon"></i> YouTube
+  </a>
+  <a href="https://web.facebook.com/profile.php?id=100071835424217" target="_blank">
+    <i class="fab fa-facebook icon"></i> Facebook
+  </a>
+  <a href="https://www.tiktok.com/@doktororgan" target="_blank">
+    <i class="fab fa-tiktok icon"></i> TikTok
+  </a>
+</body>
+</html>
